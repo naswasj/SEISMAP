@@ -1,0 +1,3 @@
+gmt
+gmt-gshhg-high
+ghostscript
